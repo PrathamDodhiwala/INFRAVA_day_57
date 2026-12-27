@@ -1,0 +1,388 @@
+dataset,field,data_type,unit,definition,nullable_in_generated_data
+annual_cashflows,project_id,text,text,Stable fictional project identifier,No
+annual_cashflows,scenario_id,text,text,Stable scenario identifier,No
+annual_cashflows,year,number,count / years,Valuation-relative annual period t=0..29,No
+annual_cashflows,construction,number,boolean 0/1,1 during construction,No
+annual_cashflows,operating,number,boolean 0/1,1 during operations,No
+annual_cashflows,capex,number,INR million,Construction cost (annual spend or total in metric tables; input base capex),No
+annual_cashflows,senior_draw,number,INR million,Senior draw; annual debt schedule movement or amount,No
+annual_cashflows,sub_draw,number,INR million,Sub draw; annual debt schedule movement or amount,No
+annual_cashflows,grant,number,INR million,Grant,No
+annual_cashflows,idc,number,INR million,Interest during construction funded by sponsor and capitalised,No
+annual_cashflows,financing_fee,number,INR million,Cash fees on initial debt draws,No
+annual_cashflows,reserve_seed,number,INR million,Initial DSRA sponsor-funded contribution,No
+annual_cashflows,sponsor_construction,number,INR million,Required sponsor construction funding (annual or cumulative),No
+annual_cashflows,utilisation,number,decimal / multiplier,Capacity use fraction (input target or modelled actual),No
+annual_cashflows,tariff,number,INR per unit,"Tariff per physical unit (initial input or annual escalated output, by table)",No
+annual_cashflows,output,number,million physical units,Capacity multiplied by utilisation,No
+annual_cashflows,user_revenue,number,INR million,User-pay revenue,No
+annual_cashflows,availability_revenue,number,INR million,Availability/service revenue,No
+annual_cashflows,gross_revenue,number,INR million,Pre revenue-sharing collections,No
+annual_cashflows,revenue,number,INR million,Net operating revenue after revenue sharing,No
+annual_cashflows,opex,number,INR million,Nominal operating costs,No
+annual_cashflows,maintenance,number,INR million,Input annual maintenance fraction of base capex; annual schedule expenditure (annual monetary amount),No
+annual_cashflows,lifecycle_capex,number,INR million,Capitalised lifecycle and equipment shock spend,No
+annual_cashflows,depreciation,number,INR million,Project unlevered straight-line depreciation,No
+annual_cashflows,book_depreciation,number,INR million,Book depreciation including IDC amortisation,No
+annual_cashflows,wc,number,INR million,Input revenue working capital fraction; annual schedule closing WC (annual monetary amount),No
+annual_cashflows,delta_wc,number,INR million,Change in working capital,No
+annual_cashflows,residual,number,INR million,Terminal sale/handback residual,No
+annual_cashflows,ebitda,number,INR million,Revenue less opex and maintenance,No
+annual_cashflows,unlevered_tax,number,INR million,Tax excluding financing tax shield,No
+annual_cashflows,cfads_unlevered,number,INR million,"Operating cash post unlevered tax, WC movement and lifecycle capex",No
+annual_cashflows,senior_open,number,INR million,Senior open; annual debt schedule movement or amount,No
+annual_cashflows,sub_open,number,INR million,Sub open; annual debt schedule movement or amount,No
+annual_cashflows,senior_interest,number,INR million,Senior interest; annual debt schedule movement or amount,No
+annual_cashflows,sub_interest,number,INR million,Sub interest; annual debt schedule movement or amount,No
+annual_cashflows,tax,number,INR million,Input flat tax rate; cash taxes in annual schedule (annual monetary amount),No
+annual_cashflows,cfads,number,INR million,"Operating cash post levered tax, WC movement and lifecycle capex",No
+annual_cashflows,refinance_draw,number,INR million,Replacement facility cash draw at refinancing,No
+annual_cashflows,refinance_repay,number,INR million,Equal old facility payoff at refinancing,No
+annual_cashflows,refinance_fee,number,INR million,Refinance transaction fee,No
+annual_cashflows,senior_principal,number,INR million,Senior principal; annual debt schedule movement or amount,No
+annual_cashflows,cash_sweep,number,INR million,Cash sweep,No
+annual_cashflows,senior_service,number,INR million,Senior service; annual debt schedule movement or amount,No
+annual_cashflows,sub_principal,number,INR million,Sub principal; annual debt schedule movement or amount,No
+annual_cashflows,sub_service,number,INR million,Sub service; annual debt schedule movement or amount,No
+annual_cashflows,dscr,number,multiple,"Levered CFADS divided by senior debt service, blank when no service",Yes
+annual_cashflows,reserve_open,number,INR million,Reserve open; debt service reserve ledger movement or balance,No
+annual_cashflows,reserve_draw,number,INR million,Reserve draw; debt service reserve ledger movement or balance,No
+annual_cashflows,reserve_release,number,INR million,Reserve release; debt service reserve ledger movement or balance,No
+annual_cashflows,reserve_topup,number,INR million,Reserve topup; debt service reserve ledger movement or balance,No
+annual_cashflows,reserve_close,number,INR million,Reserve close; debt service reserve ledger movement or balance,No
+annual_cashflows,senior_gap,number,INR million,Senior gap; annual debt schedule movement or amount,No
+annual_cashflows,sub_gap,number,INR million,Sub gap; annual debt schedule movement or amount,No
+annual_cashflows,emergency,number,INR million,Senior plus subordinate funding gap assumed funded by hypothetical equity,No
+annual_cashflows,lockup,number,boolean 0/1,1 if distribution is locked,No
+annual_cashflows,restricted_open,number,INR million,Restricted open; restricted cash movement or balance,No
+annual_cashflows,restricted_retention,number,INR million,Restricted retention; restricted cash movement or balance,No
+annual_cashflows,restricted_release,number,INR million,Restricted release; restricted cash movement or balance,No
+annual_cashflows,restricted_close,number,INR million,Restricted close; restricted cash movement or balance,No
+annual_cashflows,distribution,number,INR million,Distribution,No
+annual_cashflows,project_cf,number,INR million,Unlevered CFADS + residual − construction capex,No
+annual_cashflows,equity_cf,number,INR million,Sponsor distributions − sponsor construction funding − emergency funding,No
+annual_cashflows,senior_close,number,INR million,Senior close; annual debt schedule movement or amount,No
+annual_cashflows,sub_close,number,INR million,Sub close; annual debt schedule movement or amount,No
+annual_cashflows,ppe,number,INR million,Closing economic PPE ledger,No
+annual_cashflows,profit,number,INR million,Research net profit including financing fees and terminal disposal,No
+annual_cashflows,equity_book,number,INR million,Closing accounting-equity proxy incl grants and contributions,No
+annual_cashflows,cash_sources,number,INR million,Annual all-in cash sources,No
+annual_cashflows,cash_uses,number,INR million,Annual all-in uses,No
+annual_cashflows,cash_residual,number,INR million,Cash sources minus uses,No
+annual_cashflows,balance_residual,number,INR million,Assets minus liabilities and equity (assets−liabilities−equity),No
+break_even,project_id,text,text,Stable fictional project identifier,No
+break_even,driver,text,text,Sensitivity driver or correlation axis,No
+break_even,multiplier,number,decimal / multiplier,Solved input multiplier; blank when not found,Yes
+break_even,break_even,number,depends on metric / driver,Break-even tariff INR/unit or effective utilisation decimal by driver,Yes
+mc_correlation,driver,text,text,Sensitivity driver or correlation axis,No
+mc_correlation,capex,number,correlation decimal,Construction cost (annual spend or total in metric tables; input base capex),No
+mc_correlation,demand,number,correlation decimal,Demand,No
+mc_correlation,tariff,number,correlation decimal,"Tariff per physical unit (initial input or annual escalated output, by table)",No
+mc_correlation,rate,number,correlation decimal,Rate,No
+mc_correlation,opex,number,correlation decimal,Nominal operating costs,No
+mc_probabilities,metric,text,text,Name of metric,No
+mc_probabilities,probability,number,decimal / multiplier,Frequency across all simulated paths,No
+mc_summary,metric,text,text,Name of metric,No
+mc_summary,valid_paths,number,count / years,Count of nonmissing observations,No
+mc_summary,mean,number,depends on metric / driver,Arithmetic path mean (units follow metric),No
+mc_summary,p05,number,depends on metric / driver,Fifth percentile (units follow metric),No
+mc_summary,median,number,depends on metric / driver,Fiftieth percentile (units follow metric),No
+mc_summary,p95,number,depends on metric / driver,Ninety-fifth percentile (units follow metric),No
+minimum_viable_tariff,project_id,text,text,Stable fictional project identifier,No
+minimum_viable_tariff,tariff_multiplier,number,decimal / multiplier,Tariff multiplier,No
+minimum_viable_tariff,tariff,number,INR per unit,"Tariff per physical unit (initial input or annual escalated output, by table)",No
+minimum_viable_tariff,feasible,number,boolean 0/1,1 if candidate satisfies documented constraints,No
+minimum_viable_tariff,project_npv,number,INR million,Unlevered discounted net cash flow,No
+minimum_viable_tariff,min_dscr,number,multiple,Minimum senior coverage during service years,No
+minimum_viable_tariff,sponsor_construction,number,INR million,Required sponsor construction funding (annual or cumulative),No
+minimum_viable_tariff,emergency_funding,number,INR million,Aggregate hypothetical rescue equity for operating cash shortfalls,No
+minimum_viable_tariff,equity_irr,number,decimal / multiplier,"Unique-sign-change annual equity return, blank where undefined",No
+monte_carlo_paths,path_id,number,count / years,Unique stochastic path number in INF01 run,No
+monte_carlo_paths,project_id,text,text,Stable fictional project identifier,No
+monte_carlo_paths,project_npv,number,INR million,Unlevered discounted net cash flow,No
+monte_carlo_paths,equity_npv,number,INR million,Discounted sponsor net cash flow,No
+monte_carlo_paths,project_irr,number,decimal / multiplier,"Unique-sign-change annual project return, blank where undefined",Yes
+monte_carlo_paths,equity_irr,number,decimal / multiplier,"Unique-sign-change annual equity return, blank where undefined",Yes
+monte_carlo_paths,min_dscr,number,multiple,Minimum senior coverage during service years,No
+monte_carlo_paths,avg_dscr,number,multiple,Arithmetic average senior coverage during service years,No
+monte_carlo_paths,llcr,number,multiple,COD loan-life PV CFADS divided by original senior debt,No
+monte_carlo_paths,plcr,number,multiple,COD project-life PV CFADS divided by original senior debt,No
+monte_carlo_paths,debt_capacity,number,INR million,Indicative COD loan-life CFADS PV divided by target DSCR,No
+monte_carlo_paths,sponsor_construction,number,INR million,Required sponsor construction funding (annual or cumulative),No
+monte_carlo_paths,emergency_funding,number,INR million,Aggregate hypothetical rescue equity for operating cash shortfalls,No
+monte_carlo_paths,breach_years,number,count / years,Number of service years below covenant floor,No
+monte_carlo_paths,lockup_years,number,count / years,Number of distribution lock-up years,No
+monte_carlo_paths,capex,number,INR million,Construction cost (annual spend or total in metric tables; input base capex),No
+monte_carlo_paths,senior_debt,number,INR million,Senior debt; annual debt schedule movement or amount,No
+monte_carlo_paths,sub_debt,number,INR million,Sub debt; annual debt schedule movement or amount,No
+monte_carlo_paths,grant,number,INR million,Grant,No
+monte_carlo_paths,construction_idc,number,INR million,Cumulative interest during construction,No
+monte_carlo_paths,discounted_payback,number,count / years,First year cumulative discounted operating/project net cash recovers investment; blank if none,Yes
+monte_carlo_paths,benefit_cost,number,multiple,PV benefits / PV costs,No
+monte_carlo_paths,lcoe,number,INR per unit,"Discounted engineering construction and operating cost per MWh, solar/wind only",No
+monte_carlo_paths,max_cash_residual,number,INR million,Maximum absolute sources minus uses,No
+monte_carlo_paths,max_balance_residual,number,INR million,Maximum absolute balance-sheet equation error,No
+monte_carlo_paths,closing_senior,number,INR million,Terminal outstanding senior debt,No
+monte_carlo_paths,closing_sub,number,INR million,Terminal outstanding sub debt,No
+monte_carlo_paths,capex_mult,number,decimal / multiplier,Construction cost multiplier,No
+monte_carlo_paths,demand_mult,number,decimal / multiplier,Capacity utilisation target multiplier,No
+monte_carlo_paths,tariff_mult,number,decimal / multiplier,Tariff multiplier,No
+monte_carlo_paths,rate_shift,number,decimal / multiplier,Absolute senior and sub coupon change,No
+monte_carlo_paths,opex_mult,number,decimal / multiplier,Fixed and variable opex multiplier,No
+monte_carlo_paths,delay,number,count / years,Additional construction years,No
+monte_carlo_paths,financing_shortfall,number,INR million,Extra sponsor construction funding beyond base buffer plus emergency funding,No
+optimisation_best,project_id,text,text,Stable fictional project identifier,No
+optimisation_best,tenor,number,count / years,Senior repayment tenor years,No
+optimisation_best,senior_share,number,decimal / multiplier,Senior commitment fraction of base capex,No
+optimisation_best,feasible,number,boolean 0/1,1 if candidate satisfies documented constraints,No
+optimisation_best,project_npv,number,INR million,Unlevered discounted net cash flow,No
+optimisation_best,equity_npv,number,INR million,Discounted sponsor net cash flow,No
+optimisation_best,project_irr,number,decimal / multiplier,"Unique-sign-change annual project return, blank where undefined",No
+optimisation_best,equity_irr,number,decimal / multiplier,"Unique-sign-change annual equity return, blank where undefined",No
+optimisation_best,min_dscr,number,multiple,Minimum senior coverage during service years,No
+optimisation_best,avg_dscr,number,multiple,Arithmetic average senior coverage during service years,No
+optimisation_best,llcr,number,multiple,COD loan-life PV CFADS divided by original senior debt,No
+optimisation_best,plcr,number,multiple,COD project-life PV CFADS divided by original senior debt,No
+optimisation_best,debt_capacity,number,INR million,Indicative COD loan-life CFADS PV divided by target DSCR,No
+optimisation_best,sponsor_construction,number,INR million,Required sponsor construction funding (annual or cumulative),No
+optimisation_best,emergency_funding,number,INR million,Aggregate hypothetical rescue equity for operating cash shortfalls,No
+optimisation_best,breach_years,number,count / years,Number of service years below covenant floor,No
+optimisation_best,lockup_years,number,count / years,Number of distribution lock-up years,No
+optimisation_best,capex,number,INR million,Construction cost (annual spend or total in metric tables; input base capex),No
+optimisation_best,senior_debt,number,INR million,Senior debt; annual debt schedule movement or amount,No
+optimisation_best,sub_debt,number,INR million,Sub debt; annual debt schedule movement or amount,No
+optimisation_best,grant,number,INR million,Grant,No
+optimisation_best,construction_idc,number,INR million,Cumulative interest during construction,No
+optimisation_best,discounted_payback,number,count / years,First year cumulative discounted operating/project net cash recovers investment; blank if none,Yes
+optimisation_best,benefit_cost,number,multiple,PV benefits / PV costs,No
+optimisation_best,lcoe,number,INR per unit,"Discounted engineering construction and operating cost per MWh, solar/wind only",Yes
+optimisation_best,max_cash_residual,number,INR million,Maximum absolute sources minus uses,No
+optimisation_best,max_balance_residual,number,INR million,Maximum absolute balance-sheet equation error,No
+optimisation_best,closing_senior,number,INR million,Terminal outstanding senior debt,No
+optimisation_best,closing_sub,number,INR million,Terminal outstanding sub debt,No
+optimisation_best,required_reserve,number,INR million,Initial DSRA target,No
+optimisation_best,sponsor_funding_share,number,decimal / multiplier,Sponsor construction funding divided by total financing sources,No
+optimisation_best,selection,text,text,Optimisation selection status,No
+optimisation_grid,project_id,text,text,Stable fictional project identifier,No
+optimisation_grid,tenor,number,count / years,Senior repayment tenor years,No
+optimisation_grid,senior_share,number,decimal / multiplier,Senior commitment fraction of base capex,No
+optimisation_grid,feasible,number,boolean 0/1,1 if candidate satisfies documented constraints,No
+optimisation_grid,project_npv,number,INR million,Unlevered discounted net cash flow,No
+optimisation_grid,equity_npv,number,INR million,Discounted sponsor net cash flow,No
+optimisation_grid,project_irr,number,decimal / multiplier,"Unique-sign-change annual project return, blank where undefined",No
+optimisation_grid,equity_irr,number,decimal / multiplier,"Unique-sign-change annual equity return, blank where undefined",Yes
+optimisation_grid,min_dscr,number,multiple,Minimum senior coverage during service years,No
+optimisation_grid,avg_dscr,number,multiple,Arithmetic average senior coverage during service years,No
+optimisation_grid,llcr,number,multiple,COD loan-life PV CFADS divided by original senior debt,No
+optimisation_grid,plcr,number,multiple,COD project-life PV CFADS divided by original senior debt,No
+optimisation_grid,debt_capacity,number,INR million,Indicative COD loan-life CFADS PV divided by target DSCR,No
+optimisation_grid,sponsor_construction,number,INR million,Required sponsor construction funding (annual or cumulative),No
+optimisation_grid,emergency_funding,number,INR million,Aggregate hypothetical rescue equity for operating cash shortfalls,No
+optimisation_grid,breach_years,number,count / years,Number of service years below covenant floor,No
+optimisation_grid,lockup_years,number,count / years,Number of distribution lock-up years,No
+optimisation_grid,capex,number,INR million,Construction cost (annual spend or total in metric tables; input base capex),No
+optimisation_grid,senior_debt,number,INR million,Senior debt; annual debt schedule movement or amount,No
+optimisation_grid,sub_debt,number,INR million,Sub debt; annual debt schedule movement or amount,No
+optimisation_grid,grant,number,INR million,Grant,No
+optimisation_grid,construction_idc,number,INR million,Cumulative interest during construction,No
+optimisation_grid,discounted_payback,number,count / years,First year cumulative discounted operating/project net cash recovers investment; blank if none,Yes
+optimisation_grid,benefit_cost,number,multiple,PV benefits / PV costs,No
+optimisation_grid,lcoe,number,INR per unit,"Discounted engineering construction and operating cost per MWh, solar/wind only",Yes
+optimisation_grid,max_cash_residual,number,INR million,Maximum absolute sources minus uses,No
+optimisation_grid,max_balance_residual,number,INR million,Maximum absolute balance-sheet equation error,No
+optimisation_grid,closing_senior,number,INR million,Terminal outstanding senior debt,No
+optimisation_grid,closing_sub,number,INR million,Terminal outstanding sub debt,No
+optimisation_grid,required_reserve,number,INR million,Initial DSRA target,No
+optimisation_grid,sponsor_funding_share,number,decimal / multiplier,Sponsor construction funding divided by total financing sources,No
+portfolio_valuation,project_id,text,text,Stable fictional project identifier,No
+portfolio_valuation,project_npv,number,INR million,Unlevered discounted net cash flow,No
+portfolio_valuation,equity_npv,number,INR million,Discounted sponsor net cash flow,No
+portfolio_valuation,project_irr,number,decimal / multiplier,"Unique-sign-change annual project return, blank where undefined",No
+portfolio_valuation,equity_irr,number,decimal / multiplier,"Unique-sign-change annual equity return, blank where undefined",Yes
+portfolio_valuation,min_dscr,number,multiple,Minimum senior coverage during service years,No
+portfolio_valuation,avg_dscr,number,multiple,Arithmetic average senior coverage during service years,No
+portfolio_valuation,llcr,number,multiple,COD loan-life PV CFADS divided by original senior debt,No
+portfolio_valuation,plcr,number,multiple,COD project-life PV CFADS divided by original senior debt,No
+portfolio_valuation,debt_capacity,number,INR million,Indicative COD loan-life CFADS PV divided by target DSCR,No
+portfolio_valuation,sponsor_construction,number,INR million,Required sponsor construction funding (annual or cumulative),No
+portfolio_valuation,emergency_funding,number,INR million,Aggregate hypothetical rescue equity for operating cash shortfalls,No
+portfolio_valuation,breach_years,number,count / years,Number of service years below covenant floor,No
+portfolio_valuation,lockup_years,number,count / years,Number of distribution lock-up years,No
+portfolio_valuation,capex,number,INR million,Construction cost (annual spend or total in metric tables; input base capex),No
+portfolio_valuation,senior_debt,number,INR million,Senior debt; annual debt schedule movement or amount,No
+portfolio_valuation,sub_debt,number,INR million,Sub debt; annual debt schedule movement or amount,No
+portfolio_valuation,grant,number,INR million,Grant,No
+portfolio_valuation,construction_idc,number,INR million,Cumulative interest during construction,No
+portfolio_valuation,discounted_payback,number,count / years,First year cumulative discounted operating/project net cash recovers investment; blank if none,Yes
+portfolio_valuation,benefit_cost,number,multiple,PV benefits / PV costs,No
+portfolio_valuation,lcoe,number,INR per unit,"Discounted engineering construction and operating cost per MWh, solar/wind only",Yes
+portfolio_valuation,max_cash_residual,number,INR million,Maximum absolute sources minus uses,No
+portfolio_valuation,max_balance_residual,number,INR million,Maximum absolute balance-sheet equation error,No
+portfolio_valuation,closing_senior,number,INR million,Terminal outstanding senior debt,No
+portfolio_valuation,closing_sub,number,INR million,Terminal outstanding sub debt,No
+project_inputs,project_id,text,text,Stable fictional project identifier,No
+project_inputs,project_name,text,text,Fictional project label,No
+project_inputs,sector,text,text,Infrastructure category,No
+project_inputs,asset_type,text,text,Greenfield or brownfield,No
+project_inputs,unit,text,text,Physical output unit,No
+project_inputs,capacity,number,million physical units,Design annual capacity,No
+project_inputs,tariff,number,INR per unit,"Tariff per physical unit (initial input or annual escalated output, by table)",No
+project_inputs,capex,number,INR million,Construction cost (annual spend or total in metric tables; input base capex),No
+project_inputs,construction_years,number,count / years,Base years before COD,No
+project_inputs,utilisation,number,decimal / multiplier,Capacity use fraction (input target or modelled actual),No
+project_inputs,tariff_growth,number,decimal / multiplier,Annual nominal tariff escalation,No
+project_inputs,inflation,number,decimal / multiplier,Annual operating cost inflation,No
+project_inputs,fixed_opex,number,decimal / multiplier,Annual fixed cost as base capex fraction,No
+project_inputs,var_opex,number,decimal / multiplier,Variable operating cost ratio to initial tariff per output unit,No
+project_inputs,maintenance,number,decimal / multiplier,Input annual maintenance fraction of base capex; annual schedule expenditure (input fraction),No
+project_inputs,lifecycle,number,decimal / multiplier,Base capex fraction for 8-year lifecycle overhaul,No
+project_inputs,wc,number,decimal / multiplier,Input revenue working capital fraction; annual schedule closing WC (input fraction),No
+project_inputs,tax,number,decimal / multiplier,Input flat tax rate; cash taxes in annual schedule (input fraction),No
+project_inputs,terminal,number,decimal / multiplier,Residual proportion of stressed construction capex,No
+project_inputs,senior_share,number,decimal / multiplier,Senior commitment fraction of base capex,No
+project_inputs,sub_share,number,decimal / multiplier,Sub debt commitment fraction of base capex,No
+project_inputs,grant_share,number,decimal / multiplier,Grant commitment fraction of base capex,No
+project_inputs,senior_rate,number,decimal / multiplier,Annual nominal senior coupon,No
+project_inputs,sub_rate,number,decimal / multiplier,Annual nominal subordinated coupon,No
+project_inputs,tenor,number,count / years,Senior repayment tenor years,No
+project_inputs,sub_tenor,number,count / years,Sub repayment tenor years,No
+project_inputs,fee,number,decimal / multiplier,Fee as draw/refinance fraction,No
+project_inputs,dsra_months,number,months,Initial reserve target months of annuity,No
+project_inputs,target_dscr,number,multiple,CFADS debt sculpting target multiple,No
+project_inputs,lock_dscr,number,multiple,Senior coverage distribution restriction floor,No
+project_inputs,method,text,text,Senior repayment structure,No
+project_inputs,ppp,text,text,Fictional concession/payment form,No
+project_inputs,availability,number,decimal / multiplier,Availability revenue share,No
+project_inputs,revenue_share,number,decimal / multiplier,Government share of gross revenue,No
+project_inputs,import_share,number,decimal / multiplier,FX-sensitive capex share,No
+project_inputs,wacc,number,decimal / multiplier,Independent nominal project discount rate,No
+project_inputs,equity_discount,number,decimal / multiplier,Equity hurdle rate,No
+project_inputs,recourse,text,text,Fictional contractual classification,No
+project_inputs,sponsor_buffer,number,decimal / multiplier,Construction equity budget buffer fraction,No
+recourse_comparison,project_id,text,text,Stable fictional project identifier,No
+recourse_comparison,scenario_id,text,text,Stable scenario identifier,No
+recourse_comparison,recourse_mode,text,text,Hypothetical recourse arrangement,No
+recourse_comparison,gap_before_support,number,INR million,Funding gap before limited recourse bridge,No
+recourse_comparison,hypothetical_support_cap,number,INR million,Assumed maximum contractual sponsor support,No
+recourse_comparison,assumed_support,number,INR million,Lesser of gap and support cap,No
+recourse_comparison,residual_unfunded_gap,number,INR million,Gap remaining after assumed support,No
+repayment_comparison,project_id,text,text,Stable fictional project identifier,No
+repayment_comparison,method,text,text,Senior repayment structure,No
+repayment_comparison,project_npv,number,INR million,Unlevered discounted net cash flow,No
+repayment_comparison,equity_npv,number,INR million,Discounted sponsor net cash flow,No
+repayment_comparison,project_irr,number,decimal / multiplier,"Unique-sign-change annual project return, blank where undefined",No
+repayment_comparison,equity_irr,number,decimal / multiplier,"Unique-sign-change annual equity return, blank where undefined",Yes
+repayment_comparison,min_dscr,number,multiple,Minimum senior coverage during service years,No
+repayment_comparison,avg_dscr,number,multiple,Arithmetic average senior coverage during service years,No
+repayment_comparison,llcr,number,multiple,COD loan-life PV CFADS divided by original senior debt,No
+repayment_comparison,plcr,number,multiple,COD project-life PV CFADS divided by original senior debt,No
+repayment_comparison,debt_capacity,number,INR million,Indicative COD loan-life CFADS PV divided by target DSCR,No
+repayment_comparison,sponsor_construction,number,INR million,Required sponsor construction funding (annual or cumulative),No
+repayment_comparison,emergency_funding,number,INR million,Aggregate hypothetical rescue equity for operating cash shortfalls,No
+repayment_comparison,breach_years,number,count / years,Number of service years below covenant floor,No
+repayment_comparison,lockup_years,number,count / years,Number of distribution lock-up years,No
+repayment_comparison,capex,number,INR million,Construction cost (annual spend or total in metric tables; input base capex),No
+repayment_comparison,senior_debt,number,INR million,Senior debt; annual debt schedule movement or amount,No
+repayment_comparison,sub_debt,number,INR million,Sub debt; annual debt schedule movement or amount,No
+repayment_comparison,grant,number,INR million,Grant,No
+repayment_comparison,construction_idc,number,INR million,Cumulative interest during construction,No
+repayment_comparison,discounted_payback,number,count / years,First year cumulative discounted operating/project net cash recovers investment; blank if none,Yes
+repayment_comparison,benefit_cost,number,multiple,PV benefits / PV costs,No
+repayment_comparison,lcoe,number,INR per unit,"Discounted engineering construction and operating cost per MWh, solar/wind only",Yes
+repayment_comparison,max_cash_residual,number,INR million,Maximum absolute sources minus uses,No
+repayment_comparison,max_balance_residual,number,INR million,Maximum absolute balance-sheet equation error,No
+repayment_comparison,closing_senior,number,INR million,Terminal outstanding senior debt,No
+repayment_comparison,closing_sub,number,INR million,Terminal outstanding sub debt,No
+reserve_optimisation,project_id,text,text,Stable fictional project identifier,No
+reserve_optimisation,dsra_months,number,months,Initial reserve target months of annuity,No
+reserve_optimisation,required_reserve,number,INR million,Initial DSRA target,No
+reserve_optimisation,emergency_funding,number,INR million,Aggregate hypothetical rescue equity for operating cash shortfalls,No
+reserve_optimisation,min_dscr,number,multiple,Minimum senior coverage during service years,No
+reserve_optimisation,lockup_years,number,count / years,Number of distribution lock-up years,No
+reserve_optimisation,sponsor_construction,number,INR million,Required sponsor construction funding (annual or cumulative),No
+reserve_optimisation,feasible,number,boolean 0/1,1 if candidate satisfies documented constraints,No
+scenario_inputs,scenario_id,text,text,Stable scenario identifier,No
+scenario_inputs,scenario,text,text,Scenario display name,No
+scenario_inputs,capex_mult,number,decimal / multiplier,Construction cost multiplier,No
+scenario_inputs,delay,number,count / years,Additional construction years,No
+scenario_inputs,demand_mult,number,decimal / multiplier,Capacity utilisation target multiplier,No
+scenario_inputs,tariff_mult,number,decimal / multiplier,Tariff multiplier,No
+scenario_inputs,opex_mult,number,decimal / multiplier,Fixed and variable opex multiplier,No
+scenario_inputs,rate_shift,number,decimal / multiplier,Absolute senior and sub coupon change,No
+scenario_inputs,fx_shift,number,decimal / multiplier,Foreign currency cost depreciation proportion applied to import share,No
+scenario_inputs,refi_fail,number,boolean 0/1,Boolean (1=refinancing fails on balloon asset),No
+scenario_inputs,avail_mult,number,decimal / multiplier,Availability payment multiplier,No
+scenario_inputs,extra_lifecycle,number,decimal / multiplier,Extra capex proportion at age five,No
+scenario_inputs,grant_mult,number,decimal / multiplier,Grant multiplier,No
+scenario_inputs,sweep_share,number,decimal / multiplier,Fraction of senior post-scheduled-service cash allocated to discretionary sweep,No
+sensitivity_matrices,project_id,text,text,Stable fictional project identifier,No
+sensitivity_matrices,matrix,text,text,Two-driver sensitivity grid family,No
+sensitivity_matrices,x,number,depends on metric / driver,First driver value (WACC or tariff multiplier),No
+sensitivity_matrices,y,number,depends on metric / driver,Second driver value (capex or demand multiplier),No
+sensitivity_matrices,project_npv,number,INR million,Unlevered discounted net cash flow,No
+sensitivity_matrices,equity_irr,number,decimal / multiplier,"Unique-sign-change annual equity return, blank where undefined",Yes
+sensitivity_results,project_id,text,text,Stable fictional project identifier,No
+sensitivity_results,driver,text,text,Sensitivity driver or correlation axis,No
+sensitivity_results,value,number,depends on metric / driver,"Sensitivity input value, decimal or multiplier",No
+sensitivity_results,project_npv,number,INR million,Unlevered discounted net cash flow,No
+sensitivity_results,equity_npv,number,INR million,Discounted sponsor net cash flow,No
+sensitivity_results,project_irr,number,decimal / multiplier,"Unique-sign-change annual project return, blank where undefined",Yes
+sensitivity_results,equity_irr,number,decimal / multiplier,"Unique-sign-change annual equity return, blank where undefined",Yes
+sensitivity_results,min_dscr,number,multiple,Minimum senior coverage during service years,No
+sensitivity_results,avg_dscr,number,multiple,Arithmetic average senior coverage during service years,No
+sensitivity_results,llcr,number,multiple,COD loan-life PV CFADS divided by original senior debt,No
+sensitivity_results,plcr,number,multiple,COD project-life PV CFADS divided by original senior debt,No
+sensitivity_results,debt_capacity,number,INR million,Indicative COD loan-life CFADS PV divided by target DSCR,No
+sensitivity_results,sponsor_construction,number,INR million,Required sponsor construction funding (annual or cumulative),No
+sensitivity_results,emergency_funding,number,INR million,Aggregate hypothetical rescue equity for operating cash shortfalls,No
+sensitivity_results,breach_years,number,count / years,Number of service years below covenant floor,No
+sensitivity_results,lockup_years,number,count / years,Number of distribution lock-up years,No
+sensitivity_results,capex,number,INR million,Construction cost (annual spend or total in metric tables; input base capex),No
+sensitivity_results,senior_debt,number,INR million,Senior debt; annual debt schedule movement or amount,No
+sensitivity_results,sub_debt,number,INR million,Sub debt; annual debt schedule movement or amount,No
+sensitivity_results,grant,number,INR million,Grant,No
+sensitivity_results,construction_idc,number,INR million,Cumulative interest during construction,No
+sensitivity_results,discounted_payback,number,count / years,First year cumulative discounted operating/project net cash recovers investment; blank if none,Yes
+sensitivity_results,benefit_cost,number,multiple,PV benefits / PV costs,No
+sensitivity_results,lcoe,number,INR per unit,"Discounted engineering construction and operating cost per MWh, solar/wind only",Yes
+sensitivity_results,max_cash_residual,number,INR million,Maximum absolute sources minus uses,No
+sensitivity_results,max_balance_residual,number,INR million,Maximum absolute balance-sheet equation error,No
+sensitivity_results,closing_senior,number,INR million,Terminal outstanding senior debt,No
+sensitivity_results,closing_sub,number,INR million,Terminal outstanding sub debt,No
+stress_results,project_id,text,text,Stable fictional project identifier,No
+stress_results,scenario_id,text,text,Stable scenario identifier,No
+stress_results,project_npv,number,INR million,Unlevered discounted net cash flow,No
+stress_results,equity_npv,number,INR million,Discounted sponsor net cash flow,No
+stress_results,project_irr,number,decimal / multiplier,"Unique-sign-change annual project return, blank where undefined",Yes
+stress_results,equity_irr,number,decimal / multiplier,"Unique-sign-change annual equity return, blank where undefined",Yes
+stress_results,min_dscr,number,multiple,Minimum senior coverage during service years,No
+stress_results,avg_dscr,number,multiple,Arithmetic average senior coverage during service years,No
+stress_results,llcr,number,multiple,COD loan-life PV CFADS divided by original senior debt,No
+stress_results,plcr,number,multiple,COD project-life PV CFADS divided by original senior debt,No
+stress_results,debt_capacity,number,INR million,Indicative COD loan-life CFADS PV divided by target DSCR,No
+stress_results,sponsor_construction,number,INR million,Required sponsor construction funding (annual or cumulative),No
+stress_results,emergency_funding,number,INR million,Aggregate hypothetical rescue equity for operating cash shortfalls,No
+stress_results,breach_years,number,count / years,Number of service years below covenant floor,No
+stress_results,lockup_years,number,count / years,Number of distribution lock-up years,No
+stress_results,capex,number,INR million,Construction cost (annual spend or total in metric tables; input base capex),No
+stress_results,senior_debt,number,INR million,Senior debt; annual debt schedule movement or amount,No
+stress_results,sub_debt,number,INR million,Sub debt; annual debt schedule movement or amount,No
+stress_results,grant,number,INR million,Grant,No
+stress_results,construction_idc,number,INR million,Cumulative interest during construction,No
+stress_results,discounted_payback,number,count / years,First year cumulative discounted operating/project net cash recovers investment; blank if none,Yes
+stress_results,benefit_cost,number,multiple,PV benefits / PV costs,No
+stress_results,lcoe,number,INR per unit,"Discounted engineering construction and operating cost per MWh, solar/wind only",Yes
+stress_results,max_cash_residual,number,INR million,Maximum absolute sources minus uses,No
+stress_results,max_balance_residual,number,INR million,Maximum absolute balance-sheet equation error,No
+stress_results,closing_senior,number,INR million,Terminal outstanding senior debt,No
+stress_results,closing_sub,number,INR million,Terminal outstanding sub debt,No
+stress_results,financing_shortfall,number,INR million,Extra sponsor construction funding beyond base buffer plus emergency funding,No
+tariff_feasibility_grid,project_id,text,text,Stable fictional project identifier,No
+tariff_feasibility_grid,tariff_multiplier,number,decimal / multiplier,Tariff multiplier,No
+tariff_feasibility_grid,tariff,number,INR per unit,"Tariff per physical unit (initial input or annual escalated output, by table)",No
+tariff_feasibility_grid,feasible,number,boolean 0/1,1 if candidate satisfies documented constraints,No
+tariff_feasibility_grid,project_npv,number,INR million,Unlevered discounted net cash flow,No
+tariff_feasibility_grid,min_dscr,number,multiple,Minimum senior coverage during service years,No
+tariff_feasibility_grid,sponsor_construction,number,INR million,Required sponsor construction funding (annual or cumulative),No
+tariff_feasibility_grid,emergency_funding,number,INR million,Aggregate hypothetical rescue equity for operating cash shortfalls,No
+tariff_feasibility_grid,equity_irr,number,decimal / multiplier,"Unique-sign-change annual equity return, blank where undefined",Yes
